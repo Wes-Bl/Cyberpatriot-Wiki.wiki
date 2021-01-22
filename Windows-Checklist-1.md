@@ -1,0 +1,1 @@
+[Another Windows Checklist](https://github.com/Wes-Bl/TKA-Cyberpatriot-Wiki-2021/blob/main/CyberPatriot-Windows-Checklist.pdf)
