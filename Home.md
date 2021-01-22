@@ -1,5 +1,7 @@
 **Welcome to the TKA-Cyberpatriot wiki!**
 
+[Windows Server](serverpage)**Windows Server:**
+
 Windows 10 Field Guide 2018-2020 (MKIX)
 TKA JROTC Cyber Patriots
 C/1LT Perrino
