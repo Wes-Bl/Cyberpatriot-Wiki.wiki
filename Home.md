@@ -1,11 +1,11 @@
-Welcome to the TKA-Cyberpatriot wiki!
+**Welcome to the TKA-Cyberpatriot wiki!**
 
 Windows 10 Field Guide 2018-2020 (MKIX)
 TKA JROTC Cyber Patriots
 C/1LT Perrino
 
 
-Intro:
+**Intro:**
 Windows 10 is an up-to-date, modern operating system from Microsoft, and is used by most people who own a computer. Consequently, people know Windows so well, they hack others and steal private information. As cadets in the cyber patriot program, you will be hardening security inside of a simulator. This document is a how-to-guide on what the United State’s Air Force Cyber Patriot Competition Grading System is looking to see accomplished.  The USAF has strict guidelines on what they want from you to gain points, but no fear, this teaches you the basics of Windows 10. First, you need to familiarize yourself with many of these terms in this manual. Any and everything could be used in the tournaments! The whole intent in this is so this becomes muscle memory by the time state comes around. 
 
 NOTE: Security is vital! The USAF wants you to do anything to harden the security levels. That ranges from windows updates (only that of permission from a mentor), doing a sweep of every single file (CC Cleaner, Windows Defender). 
@@ -13,14 +13,14 @@ NOTE: Security is vital! The USAF wants you to do anything to harden the securit
 Frequently Used Applications:
 There are countless applications on the computer. However, there are a few key ones. They are the Control Panel, Computer Management, MMC, File Explorer, and Local Security Policy. All five of these are vital to navigating the computer. However, the search bar is also useful for looking for these applications. Also, the CMB (Command Prompt) is essential for running specific commands. Keep in mind you may need to hash items. There is a program called WinMD5 which hashes any selected file instantly. The hashes are essential for locating a specific file assigned. Hashing is common in forensic questions. 
 
-Control Panel
+**Control Panel**
 The Control Panel is the hub of the computer. You can change most of the computer’s settings via the control panel. Systems and Security, Network and Internet, Hardware and Sound, Programs, User Accounts, Appearance and Personalization, Clock and Region, and Ease of Access are within the control panel. Then there are different functions under each section. For instance, the firewall settings are under systems and security. Remember, this is an essential space to navigate during a tournament. 
 
-How to use the Control Panel
+**How to use the Control Panel**
 Example: Turn on Public Firewall
 First, open the Control Panel. Second, locate and open Systems and Security. Next, find the link that says “Windows Defender Firewall.” After you open that link, look on the left for a link that says” turn windows firewall on and off.” Finally, open the link and turn on any the Public Firewall.
 
-User Auditing and System Auditing
+**User Auditing and System Auditing**
 Auditing is the technical term for monitoring. It is an ability that both you and the computer have. You can audit the computer by checking through the settings, firewalls, etc. However, the computer can also regulate those settings This is where problems begin. You can regulate the computer settings, however, it could accidentally delete an important file, not install an update, or possible leave your computer vulnerable. Auditing can control audit account logons, audit account management, auditing directory service, auditing object access, policy privileges, audit process tracking, and many more. On the bright side, you can fix and manage the auditing programs so you will not have to always monitor that. 
 
 How to use Auditing
