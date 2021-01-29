@@ -4,6 +4,8 @@ _If you are a TKA team member, email Blackwell, W for permission to edit_
 
 This is a very new wiki, so please help out by adding new entries! 
 
+*We need more Ubuntu people on here to create some references!
+
 [Windows Server](serverpage)
 
 [Windows 10 Checklist 1](https://github.com/Wes-Bl/TKA-Cyberpatriot-Wiki-2021/wiki/Windows-10-Checklist)
