@@ -1,0 +1,1 @@
+Here's another Windows 10 Checklist:https://github.com/Wes-Bl/TKA-Cyberpatriot-Wiki-2021/blob/main/filedownload.ashx.pdf
