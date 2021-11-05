@@ -1,6 +1,4 @@
-### _**OFFICIAL COMPREHENSIVE LINUX**_
-
-### _**CYBERPATRIOT CHECKLIST**_
+### _**OFFICIAL COMPREHENSIVE LINUX CYBERPATRIOT CHECKLIST**_
 
 [This Checklist in PDF Format](https://github.com/Wes-Bl/TKA-Cyberpatriot-Wiki-2021/blob/main/Linux%20Official%20CyberPatriot%20Checklist.pdf)
 
